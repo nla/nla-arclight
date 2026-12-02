@@ -10,6 +10,7 @@ Custom implementation of [ArcLight](https://samvera.atlassian.net/wiki/spaces/sa
 
 * [Requirements](#requirements)
 * [Configuration](#configuration)
+    + [Font Awesome assets](#font-awesome-assets)
     + [Environment Variables](#environment-variables)
         - [ArcLight database](#arclight-database)
         - [Solr](#solr)
@@ -128,6 +129,11 @@ These variables are mainly used in the deployment environment.
     PATRON_UPGRADE_URL - URL to the patron login upgrade service
     PATRON_REGISTRATION_URL - URL to the user registration service
 </details>
+
+### Font Awesome assets
+
+Font Awesome kit `26bddccc03` is installed through Yarn and served locally rather
+than loaded from Font Awesome's hosted service.
 
 ## Setup
 
