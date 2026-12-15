@@ -23,6 +23,7 @@
     "stimulus-clipboard": "^4.0.1"
   },
   "resolutions": {
+    "chart.js": "^4.6.1",
     "picomatch": "^4.0.4"
   },
   "scripts": {
